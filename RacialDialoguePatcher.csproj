@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>RacialDialoguePatcher</RootNamespace>
+    <AssemblyName>RacialDialoguePatcher</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!--
+      Mutagen.Bethesda.Synthesis pulls in Mutagen.Bethesda.Skyrim transitively.
+      Pin to a specific version to avoid unexpected API changes; bump deliberately.
+    -->
+    <PackageReference Include="Mutagen.Bethesda.Synthesis" Version="0.29.5" />
+  </ItemGroup>
+</Project>
